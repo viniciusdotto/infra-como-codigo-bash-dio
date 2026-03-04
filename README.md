@@ -17,7 +17,7 @@ Este script automatiza a configuração completa de um servidor web, realizando 
 
 ---
 
-## 🌐 Testando o servidor
+## Testando o servidor
 
 Após a execução do script, acesse no navegador o IP exibido no terminal:
 
@@ -27,7 +27,7 @@ http://<IP_DO_SERVIDOR>
 
 ---
 
-## 📁 Estrutura do repositório
+## Estrutura do repositório
 
 ```
 .
